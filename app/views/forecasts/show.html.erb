@@ -1,0 +1,39 @@
+<h1>Forecast Details</h1>
+
+<p>
+  Address Searched:
+  <%= @address %>
+</p>
+
+<p>
+  Weather Region:
+  <%= @forecast.city %>
+</p>
+
+<p>
+  Current Temperature:
+  <%= @forecast.temperature %> °C
+</p>
+
+<p>
+  High:
+  <%= @forecast.high %> °C
+</p>
+
+<p>
+  Low:
+  <%= @forecast.low %> °C
+</p>
+
+<p>
+  Conditions:
+  <%= @forecast.description %>
+</p>
+
+<% if @forecast.cached %>
+  <div style="color:green;">
+    Retrieved From Cache
+  </div>
+<% end %>
+
+<%= link_to "Search Again", root_path, class: "btn btn-primary" %>
